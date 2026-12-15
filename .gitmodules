@@ -1,0 +1,4 @@
+[submodule "models/0106-BATCopter"]
+	path = models/0106-BATCopter
+	url = https://github.com/UVicCfAR/0106-BATCopter.git
+	branch = gazebo-harmonic
